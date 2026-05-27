@@ -1,0 +1,13 @@
+name = "CPGEinWeyls"
+uuid = "e2f9d94a-9223-4b49-bf93-6b8477bd48e8"
+authors = ["Fernando Peñaranda"]
+version = "1.0.0-DEV"
+
+[compat]
+julia = "1.9"
+
+[extras]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Test"]
